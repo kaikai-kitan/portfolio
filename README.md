@@ -4,7 +4,7 @@
 
 ## 公開サイト
 
-> デプロイ後にURLをここに記載してください
+> https://portfolio-9xc.pages.dev/
 
 ---
 
